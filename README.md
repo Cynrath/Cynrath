@@ -24,7 +24,7 @@ I build practical software for real repositories: coding-agent workflows, develo
 <tr>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/Cynrath/agent-context-kit">AgentContextKit</a></strong><br />
-An offline-first developer toolkit that helps make repositories safer and easier for AI coding agents to understand and work with.
+An offline-first developer toolkit for repository readiness, evidence-backed engineering workflows, and approval-bound local agent operations.
 </td>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/Cynrath/ackit-spec-kit-bridge">ACKit Spec Kit Bridge</a></strong><br />
@@ -56,8 +56,16 @@ Community bridge between GitHub Spec Kit and ACKit that maps spec-driven artifac
 - Task-first and docs-first development workflows.
 - Security, secret, privacy, and repository-hygiene checks.
 - CI-friendly reports and automation-ready outputs.
+- ACKit Desktop and secure local MCP: 22 direct read-only tools; 46 tools with the opt-in managed profile, including approval-bound file, document, and process operations.
 
-Project details, installation, commands, architecture, development status, and release information live in the [AgentContextKit repository](https://github.com/Cynrath/agent-context-kit).
+**Latest stable: [v0.6.0](https://github.com/Cynrath/agent-context-kit/releases/tag/v0.6.0)** · [npm](https://www.npmjs.com/package/@cynrath/agent-context-kit) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Cynrath.ackit-vscode) · [Product site](https://cynrath.github.io/agent-context-kit/) · [Docs7 documentation](https://cynrath-agent-context-kit.docs7.io/)
+
+```bash
+npm install --global @cynrath/agent-context-kit
+ackit --version
+```
+
+The CLI requires Node.js 22+; the native Desktop approval UI requires Node.js 24+. See the [AgentContextKit repository](https://github.com/Cynrath/agent-context-kit) for architecture, commands and secure connection setup.
 
 ## Current Focus
 
