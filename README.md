@@ -58,7 +58,7 @@ Community bridge between GitHub Spec Kit and ACKit that maps spec-driven artifac
 - CI-friendly reports and automation-ready outputs.
 - ACKit Desktop and secure local MCP: 22 direct read-only tools; 46 tools with the opt-in managed profile, including approval-bound file, document, and process operations.
 
-**Latest stable: [v0.6.0](https://github.com/Cynrath/agent-context-kit/releases/tag/v0.6.0)** · [npm](https://www.npmjs.com/package/@cynrath/agent-context-kit) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Cynrath.ackit-vscode) · [Product site](https://cynrath.github.io/agent-context-kit/) · [Docs7 documentation](https://cynrath-agent-context-kit.docs7.io/)
+**Latest stable: [v0.6.1](https://github.com/Cynrath/agent-context-kit/releases/tag/v0.6.1)** · [npm](https://www.npmjs.com/package/@cynrath/agent-context-kit) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Cynrath.ackit-vscode) · [Product site](https://cynrath.github.io/agent-context-kit/) · [Docs7 documentation](https://cynrath-agent-context-kit.docs7.io/)
 
 ```bash
 npm install --global @cynrath/agent-context-kit
